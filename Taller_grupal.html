@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Black Goose Bistro | Pizza-on-Demand</title>
+</head>
+<body>
+
+    <h1>Black Goose Bistro | Pizza-on-Demand</h1>
+
+    <p>
+        Our 12" wood-fired pizzas are available for delivery.
+        Build your custom pizza and we'll deliver it within an hour.
+    </p>
+
+    <form action="http://blackgoosebistro.com/pizza.php" method="post">
+
+        <fieldset>
+            <legend>Your Information</legend>
+
+            <p>
+                <label>Name:</label>
+                <input type="text" name="customname">
+            </p>
+
+            <p>
+                <label>Address:</label>
+                <input type="text" name="address">
+            </p>
+
+            <p>
+                <label>Telephone Number:</label>
+                <input type="tel" name="telephone">
+            </p>
+
+            <p>
+                <label>Email:</label>
+                <input type="email" name="email">
+            </p>
+
+            <p>
+                <label>Delivery instructions:</label><br>
+                <textarea name="instructions" rows="5" cols="50"
+                ></textarea>
+            </p>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+          <fieldset>
+            <legend>Design Your Dream Pizza</legend>
+
+            <p>Pizza specs</p>
+
+            <p><strong>Crust (Choose one):</strong></p>
+
+            <p>
+                <input type="radio" name="crust" value="classic white" checked>
+                Classic white
+            </p>
+
+            <p>
+                <input type="radio" name="crust" value="multigrain">
+                Multigrain
+            </p>
+
+            <p>
+                <input type="radio" name="crust" value="cheese stuffed">
+                Cheese-stuffed crust
+            </p>
+
+            <p>
+                <input type="radio" name="crust" value="gluten free">
+                Gluten-free
+            </p>
+            </fieldset>
+           <fieldset>
+            <legend>Toppings (Choose as many as you want):</legend>
+
+              <p><input type="checkbox" name="toppings[]" checked> Red sauce</p>
+              <p><input type="checkbox" name="toppings[]"> White sauce</p>
+              <p><input type="checkbox" name="toppings[]"> Mozzarella cheese</p>
+              <p><input type="checkbox" name="toppings[]"> Pepperoni</p>
+              <p><input type="checkbox" name="toppings[]"> Mushrooms</p>
+              <p><input type="checkbox" name="toppings[]"> Peppers</p>
+              <p><input type="checkbox" name="toppings[]"> Anchovies</p>
+              </fieldset>
+         </fieldset>
+
+         <br>
+           <fieldset>
+            <legend>Number</legend>
+            <p>
+              
+                How many pizzas:
+                <select name="pizzas">
+                    <option>1</option>
+                    <option>2</option>
+                    <option>3</option>
+                    <option>4</option>
+                    <option>5</option>
+                    <option>6</option>
+                </select>
+            </p>
+
+            <p>
+                <input type="submit" value="Bring me a pizza!">
+            </p>
+          </fieldset>
+
+    </form>
+
+</body>
+</html>
